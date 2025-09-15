@@ -1,0 +1,9 @@
+Pillow
+google-genai
+python-dotenv
+fastapi
+uvicorn
+python-multipart
+google-generativeai
+streamlit
+requests
