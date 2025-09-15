@@ -7,7 +7,7 @@ from PIL import Image
 from io import BytesIO
 import base64
 import uuid
-
+import os
 
 app = FastAPI(title="Google Gemini API Image Editor", 
 description="A simple API that uses Google's Gemini API to modify images based on text prompts.",
